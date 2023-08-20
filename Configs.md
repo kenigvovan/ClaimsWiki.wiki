@@ -1,3 +1,4 @@
+//TODO
 There are 3 files in which you can change setting - claims.json, alliance_level_info.json and city_level_info.json
 
 city_level_info:
