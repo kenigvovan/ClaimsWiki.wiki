@@ -1,7 +1,8 @@
 /a or /alliance
 * new ALLIANCENAME
 * delete
-* set name NEWALLIANCENAME
+* set 
+  * name NEWALLIANCENAME
   * set fee #
 * invite CITYNAME
 * invitelist #
