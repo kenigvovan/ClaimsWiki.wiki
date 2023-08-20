@@ -1,0 +1,3 @@
+Can be created only in the borders of the tavern plot (/plot set type tavern). For every inner claim you can change flags for use/build/attack(animals), list of players, who has access to this claim. There are max number of claims for one plot (set by config, default - 4). Command for creation and etc below (for /plot innerclaim ...). You should stand in tavern-plot which you want to change/show. 
+
+You select first point with /plot innerclaim start, second /plot innerclaim end and selected area will be highlighted.
