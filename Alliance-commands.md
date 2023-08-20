@@ -1,16 +1,16 @@
 /a or /alliance
-/a new ALLIANCENAME
-/a delete
-/a set name NEWALLIANCENAME
-/a set fee #
-/a invite CITYNAME
-/a invitelist #
+* new ALLIANCENAME
+* delete
+* set name NEWALLIANCENAME
+  * set fee #
+* invite CITYNAME
+* invitelist #
 
-/a conflict declare ALLIANCENAME
-/a conflict letterssent #
-/a conflict lettersreceived #
-/a conflict denystart ALLIANCENAME
-/a conflict acceptstart ALLIANCENAME
-/a conflict stop ALLIANCENAME
-/a conflict acceptstop ALLIANCENAME
-/a conflict denystop ALLIANCENAME
+* conflict declare ALLIANCENAME
+* conflict letterssent #
+* conflict lettersreceived #
+* conflict denystart ALLIANCENAME
+* conflict acceptstart ALLIANCENAME
+* conflict stop ALLIANCENAME
+* conflict acceptstop ALLIANCENAME
+* conflict denystop ALLIANCENAME
