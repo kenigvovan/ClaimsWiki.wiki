@@ -16,6 +16,19 @@ claims.json:
 * NEW_ALLIANCE_COST - Price of a new alliance
 * NEW_VILLAGE_COST - Price of a new village
 * CITY_NAME_CHANGE_COST - City rename cost
+* DELETE_CITIZEN_FROM_CITY_IF_DOESN_PAY_FEE - If true, citizen will be kicked from city if didn't pay fee
+* CITY_BASE_CARE - Amount of money city will pay everyday in addition to other expenses
+* ALLIANCE_BASE_CARE - Same ^ , but for alliance
+* CITY_MAX_DEBT - After this threahold city will be deleted, if == 0, then there is not limit and city just won't be able to claim new plots, rename atc.
+* CITY_ALLIANCE_DEBT - Same ^ logic
+* NEUTRAL_ALLANCE_PAYMENT - If alliance uses neutral state, it will pay this amount of coins every day
+* ADDITIONAL_COST_OF_NO_PVP_PLOT - For every plot with no-pvp flag city will pay (if true)
+* ALLIANCE_RENAME_COST - Alliance rename cost
+* ALLIANCE_MAX_FEE - Max fee alliance can set for every city
+* PLOT_CLAIM_PRICE - Price to claim new plot(by city)
+* MAX_CITY_FEE - Max fee city can set for citizens
+* SUMMON_PAYMENT - Price of teleporation on summon plot
+
 
 PATH_TO_DB_AND_JSON_FILES  -  path to directory where json file (not claims.json, it will be in ModConfig) will be stored
 DB_NAME, MANUALLY_BACKUP_FILE_NAME, DAILY_BACKUP_FILE_NAME, HOURLY_BACKUP_FILE_NAME  -  DB files names
