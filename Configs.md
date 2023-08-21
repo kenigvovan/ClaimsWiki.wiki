@@ -1,4 +1,3 @@
-//TODO
 There are 3 files in which you can change setting - claims.json, alliance_level_info.json and city_level_info.json
 
 city_level_info.json:
@@ -9,6 +8,14 @@ city_level_info.json:
 
 claims.json:
 
+* NAME_OF_PAYMENT_ITEM - code of item, which is used as payment
+* CITY_ACCOUNT_STRING_PREFIX - Added to the name of city's money account
+* ALLIANCE_ACCOUNT_STRING_PREFIX - Added to the name of alliance's money account
+* CACHE_CHEST_BANK_CHUNKS_USED - Amount of money in the chest are saved to cache, let game not to load chunks only to check bank status or withdraw payment
+* NEW_CITY_COST- Price of a new city
+* NEW_ALLIANCE_COST - Price of a new alliance
+* NEW_VILLAGE_COST - Price of a new village
+* CITY_NAME_CHANGE_COST - City rename cost
 
 PATH_TO_DB_AND_JSON_FILES  -  path to directory where json file (not claims.json, it will be in ModConfig) will be stored
 DB_NAME, MANUALLY_BACKUP_FILE_NAME, DAILY_BACKUP_FILE_NAME, HOURLY_BACKUP_FILE_NAME  -  DB files names
