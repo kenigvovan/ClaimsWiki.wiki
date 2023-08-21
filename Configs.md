@@ -1,16 +1,14 @@
 //TODO
 There are 3 files in which you can change setting - claims.json, alliance_level_info.json and city_level_info.json
 
-city_level_info:
+city_level_info.json:
 
-amountOfPlots   -  amount of plots city can claim on specific level
-outGo  -  amount of payment items city will pay (without price of plots)
-summonPlots  -  amount of summon plots city can have
+* amountOfPlots   -  amount of plots city can claim on specific level
+* outGo  -  amount of payment items city will pay (without price of plots)
+* summonPlots  -  amount of summon plots city can have
+
 claims.json:
 
-There are a lot of different setting, part of them already have comment (other will be added).
-
-Below is part of them:
 
 PATH_TO_DB_AND_JSON_FILES  -  path to directory where json file (not claims.json, it will be in ModConfig) will be stored
 DB_NAME, MANUALLY_BACKUP_FILE_NAME, DAILY_BACKUP_FILE_NAME, HOURLY_BACKUP_FILE_NAME  -  DB files names
