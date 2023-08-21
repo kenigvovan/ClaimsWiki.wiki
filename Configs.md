@@ -28,20 +28,35 @@ claims.json:
 * PLOT_CLAIM_PRICE - Price to claim new plot(by city)
 * MAX_CITY_FEE - Max fee city can set for citizens
 * SUMMON_PAYMENT - Price of teleporation on summon plot
+* CLOSED_ECONOMY - All fee collected will be stored on global account
+* GLOBAL_ACCOUNT_NAME - Name of global account
+
+//DATABASE
+* PATH_TO_DB_AND_JSON_FILES -
+* DB_NAME -
+* MANUALLY_BACKUP_FILE_NAME - 
+* DAILY_BACKUP_FILE_NAME - 
+* HOURLY_BACKUP_FILE_NAME -
+* PERMS_FILE_NAME - 
+
+//CHAT
+* USE_MOD_CHAT_WINDOW - If true, all messages from mod will be sent to mod's chat tab
+* CHAT_WINDOW_NAME - Name of mod's window. If you change it, previously created window will NOT be removed automaticly
+* PREFIX_COLOR_PLAYER - 
+* NAME_COLOR_PLAYER - 
+* POSTFIX_COLOR_PLAYER -
+* CITY_COLOR_NAME - 
+* MAX_CITIZEN_TITLE_LENGTH - Max prefix length of title for city's citizen
+* LOCAL_CHAT_DISTANCE - In this ditance local chat will send messages
+
+//INVITATIONS
+* MAX_SENT_INVITATIONS_CITY
+* MAX_SENT_INVITATIONS_VILLAGE
+* MAX_RECEIVED_INVITATIONS_CITY
+* MAX_RECEIVED_INVITATIONS_PLAYER
+* MAX_SENT_INVITATIONS_ALLIANCE
 
 
-PATH_TO_DB_AND_JSON_FILES  -  path to directory where json file (not claims.json, it will be in ModConfig) will be stored
-DB_NAME, MANUALLY_BACKUP_FILE_NAME, DAILY_BACKUP_FILE_NAME, HOURLY_BACKUP_FILE_NAME  -  DB files names
-NEW_CITY_COST, NEW_ALLIANCE_COST, NEW_VILLAGE_COST  and others  -  prices for creation
-HOUR_NEW_DAY_START  -  real time hour when taxes collected
-MIN_DISTANCE_FROM_OTHER_CITY_NEW_CITY  -  min distance between cities
-BLOCKED_COMMANDS_PRISON  -  list of commands which players can not use in prison
-PROTECTED_MOB_TYPES  -  names of mobs which will be protected in plot
-AGREE_FOR_CONFLICT  -  both alliancies have to agree on the start of the conflict
-MAX_LENGTH_CITY_NAME 
-SUMMON_MIN_PLAYERS  -  count of players which should be near the summon plot to let player to tp (can be 0)
-SUMMON_HOR_RANGE and SUMMON_VER_RANGE    -   used by summon plot
-SUMMON_ALLOWED   -  
-PLOT_BORDERS_COLOR_WILD_PLOT, PLOT_BORDERS_COLOR_ALLY_PLOT, PLOT_BORDERS_COLOR_ENEMY_PLOT  - rgb colors for different state of plot
-MAX_NUMBER_INNER_CLAIM_PER_TAVERN  -  max count of inner claims for tavern plot
-NEW_CITY_ONLY_BY_ITEM   -   new city can be  created only by item from claimsExt mod
+
+
+
