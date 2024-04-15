@@ -7,8 +7,7 @@ There are 3 rights you can set for plot:
 * damage to animals in plot
 
 This rights can be set for different groups
-* citizen (member of the city/village)
-* ally (member of city which is in the same alliance)
+* citizen 
 * friend (player which you add at list of your friends)
 * stranger (all others)
 
