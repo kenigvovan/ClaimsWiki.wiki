@@ -1,10 +1,16 @@
 The goal of the mod is to expand players' abilities to acquire territory and manage it. <br>
 
 To be able to claim plots you need to create a city, for which you'll need to have some money.[Economy]<br>
-The plot you were standing on when you created the city will be the first city's claimed plot.
+The plot you were standing on when you created the city will be the first city's claimed plot.<br>
 After that you can buy other plots, invite players.
 
 [Plot is 16x16 area with the height of the world.] 
+
+In each plot you can configure access flags that allow - building/breaking, using blocks, damage to animals, as well as <br>
+flags for pvp, spread of fire and explosions. Flags can be customized for a group - friend, city resident or stranger.
+
+To manage the city there is a GUI, which also contains information about the city, invitations to the city, a list of friends and more.
+Some functionality is not included in the GUI (at least for now), such as deleting a city, but you can always do this using chat commands.
 
 * [General description](https://github.com/kenigvovan/ClaimsWiki/wiki/General-description)
 * [Economy](https://github.com/kenigvovan/ClaimsWiki/wiki/Economy)
