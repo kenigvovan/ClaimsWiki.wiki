@@ -12,6 +12,10 @@ flags for pvp, spread of fire and explosions. Flags can be customized for a grou
 To manage the city there is a GUI, which also contains information about the city, invitations to the city, a list of friends and more.
 Some functionality is not included in the GUI (at least for now), such as deleting a city, but you can always do this using chat commands.
 
+Amount of plots city can have depends on amount of citizens.<br>
+[But you can buy some extra plots although they in turn will cost more.]<br>
+
+
 * [General description](https://github.com/kenigvovan/ClaimsWiki/wiki/General-description)
 * [Economy](https://github.com/kenigvovan/ClaimsWiki/wiki/Economy)
 * [Inner claims](https://github.com/kenigvovan/ClaimsWiki/wiki/Inner-claims)
