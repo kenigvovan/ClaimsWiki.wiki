@@ -1,4 +1,4 @@
-The mod uses a CAN Economy for players'/cities' money accounts. They are ordinary chests that are configured as a city/player bank. <br>
+The mod uses a CAN Economy for players'/cities' money accounts. Accounts are ordinary chests that are configured as a city/player bank. <br>
 [Virtual accounts as a second option may be added later, but this is not the case now.] <br>
 
 To create a bank for a player, you need to place a chest and place a sign on any of its sides (w/n/e/s). After that<br>
