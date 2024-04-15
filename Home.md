@@ -19,6 +19,9 @@ Every mod's day (by default real day duration - MOD_DAY_DURATION_IN_SECONDS) tax
 High of payment depends on city level (amount of citizens) which change "UnconditionalPayment" for city, on types of claimed<br>
 plots - different plot types has different daily cost.<br>
 
+By default new plot can be bought only if is placed on border with already claimed plot, but you can but an outpost which <br>
+has no such limitation.<br>
+
 
 * [General description](https://github.com/kenigvovan/ClaimsWiki/wiki/General-description)
 * [Economy](https://github.com/kenigvovan/ClaimsWiki/wiki/Economy)
