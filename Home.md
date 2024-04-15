@@ -15,6 +15,10 @@ Some functionality is not included in the GUI (at least for now), such as deleti
 Amount of plots city can have depends on amount of citizens.<br>
 [But you can buy some extra plots although they in turn will cost more.]<br>
 
+Every mod's day (by default real day duration - MOD_DAY_DURATION_IN_SECONDS) taxes are collected from cities and citizens.<br>
+High of payment depends on city level (amount of citizens) which change "UnconditionalPayment" for city, on types of claimed<br>
+plots - different plot types has different daily cost.<br>
+
 
 * [General description](https://github.com/kenigvovan/ClaimsWiki/wiki/General-description)
 * [Economy](https://github.com/kenigvovan/ClaimsWiki/wiki/Economy)
