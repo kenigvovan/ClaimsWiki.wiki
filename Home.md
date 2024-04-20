@@ -25,7 +25,7 @@ has no such limitation.<br>
 * [Economy](https://github.com/kenigvovan/ClaimsWiki/wiki/Economy)
 * [Commands](https://github.com/kenigvovan/ClaimsWiki/wiki/Commands)
 * [Config](https://github.com/kenigvovan/ClaimsWiki/wiki/Config)
-
+* [GUI](https://github.com/kenigvovan/ClaimsWiki/wiki/GUI)
 
 <br><br><br>
 [Random useful info]<br>
