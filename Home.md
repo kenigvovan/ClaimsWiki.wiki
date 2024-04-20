@@ -4,7 +4,7 @@ To be able to claim plots you need to create a city, for which you'll need to ha
 The plot you were standing on when you created the city will be the first city's claimed plot.<br>
 After that you can buy other plots, invite players.
 
-[Plot is 16x16 area with the height of the world.] 
+[Plot is 16x16 area with the height of the world] 
 
 In each plot you can configure access flags that allow - building/breaking, using blocks, damage to animals, as well as <br>
 flags for pvp, spread of fire and explosions. Flags can be customized for a group - friend, city resident or stranger.
