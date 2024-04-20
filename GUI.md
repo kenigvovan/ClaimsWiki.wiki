@@ -1,4 +1,4 @@
-The GUI should provide the player with various types of information and make it easier to use commands.<br>
+The GUI [default hotket is CTRL + P] should provide the player with various types of information and make it easier to use commands.<br>
 At the moment it contains 4 tabs: City, Info, Prices, Plot.<br>
 
 <details> 
