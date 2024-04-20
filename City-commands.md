@@ -3,7 +3,7 @@ PERMTYPE = build, use, attack (attack protected animals)
 
 #####################################################################################
 
-city
+/city
 
 * new NAME 
 * delete
@@ -28,3 +28,10 @@ city
   * add/remove RANKNAME PLAYERNAME
   * list
   * list PLAYERNAME
+
+/citizen
+* friend add/remove PLAYERNAME
+* info PLAYERNAME
+* invitelist show #
+* set
+  * p PERMGROUP PERMTYPE on/off
