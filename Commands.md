@@ -11,9 +11,7 @@ PERMTYPE = build, use, attack (attack protected animals)
 * claim
 * unclaim
 * claimscolor COLOR
-* invite PLAYERNAME
-* uninvite PLAYERNAME
-* kick PLAYERNAME
+* invite/uninvite/kick PLAYERNAME
 * join CITYNAME
 * leave
 * invitesent  - list of sent invitations (from this city to players)
@@ -30,8 +28,8 @@ PERMTYPE = build, use, attack (attack protected animals)
   * list PLAYERNAME
 
 /citizen
-* friend add/remove PLAYERNAME
-* info PLAYERNAME
-* invitelist show #
-* set
-  * p PERMGROUP PERMTYPE on/off
+  * friend add/remove PLAYERNAME
+  * info PLAYERNAME
+  * invitelist show #
+  * set
+     * p PERMGROUP PERMTYPE on/off
