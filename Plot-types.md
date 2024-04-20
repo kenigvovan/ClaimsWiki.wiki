@@ -1,8 +1,8 @@
 Implemented plot types:
-* Summon
-* Prison
+* Summon [turned off for overhaul]
+* Prison [turned off for overhaul]
 * Embassy
-* Tavern 
+* Tavern [turned off for overhaul]
 
 **Summon**: in the border of this plot can be set point there citizen of the city can
 teleport. By default near this summon point should stay other 2 players to let player to
