@@ -23,8 +23,7 @@ By default new plot can be bought only if is placed on border with already claim
 has no such limitation.<br>
 
 * [Economy](https://github.com/kenigvovan/ClaimsWiki/wiki/Economy)
-* [Plot commands](https://github.com/kenigvovan/ClaimsWiki/wiki/Plot-commands)
-* [City commands](https://github.com/kenigvovan/ClaimsWiki/wiki/City-commands)
+* [Commands](https://github.com/kenigvovan/ClaimsWiki/wiki/Commands)
 * [Config](https://github.com/kenigvovan/ClaimsWiki/wiki/Config)
 
 
