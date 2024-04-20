@@ -1,9 +1,10 @@
-PERMGROUP = citizen, ally, stranger, friend
-PERMTYPE = build, use, attack (attack protected animals)
+### PERMGROUP = friend, citizen, stranger
+### PERMTYPE = build, use, attack (attack entities)
 
-#####################################################################################
+***
 
-/city
+
+###  /city
 
 * new NAME 
 * delete
@@ -27,7 +28,7 @@ PERMTYPE = build, use, attack (attack protected animals)
   * list
   * list PLAYERNAME
 
-/citizen
+### /citizen
   * friend add/remove PLAYERNAME
   * info PLAYERNAME
   * invitelist show #
