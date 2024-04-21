@@ -27,4 +27,6 @@ In the plot tab now shows its chunk coordinates, its name, owner's name, plot ty
 * ~~enabling display of plots boundaries~~
 * ~~changing the name and type of plot~~
 * ~~set a city plot for sale to residents and back to not for sale~~
-
+* show/add/remove criminals in city
+* set/remove/list prison cells
+* check for permissions on client side before showing some buttons
