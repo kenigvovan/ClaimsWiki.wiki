@@ -30,3 +30,4 @@ In the plot tab now shows its chunk coordinates, its name, owner's name, plot ty
 * show/add/remove criminals in city
 * set/remove/list prison cells
 * check for permissions on client side before showing some buttons
+* list existing cities with sorting (on client cached)
