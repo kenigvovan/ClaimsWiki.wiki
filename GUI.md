@@ -18,13 +18,13 @@ In the plot tab now shows its chunk coordinates, its name, owner's name, plot ty
 
 [Functions that are not yet in the GUI]<br>
 * changing the prefix/title of the selected citizen
-* purchasing a plot as a resident (not a new chunk for the city)
+* ~~purchasing a plot as a resident (not a new chunk for the city)~~
 * ~~displaying a list of player friends and adding/removing to/from it~~
 * setting up flags for a citizen/city - they are used for newly acquired city plots/after players purchase city plots for theirself
 * there is no way to buy additional plots above the limit
 * show invitations sent by the city
 * change the color of plots assigned to the city on the map
-* enabling display of plots boundaries
-* changing the name and type of plot
+* ~~enabling display of plots boundaries~~
+* ~~changing the name and type of plot~~
 * ~~set a city plot for sale to residents and back to not for sale~~
 
