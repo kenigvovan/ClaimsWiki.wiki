@@ -17,7 +17,7 @@ It also provides some button for claiming/unclaiming plots, invite/uninvite/kick
 In the plot tab now shows its chunk coordinates, its name, owner's name, plot type, tax, sale price. Also provides subtab with permissions setting for current plot using switch buttons.<br>
 
 [Functions that are not yet in the GUI]<br>
-* changing the prefix/title of the selected citizen
+* changing the prefix/title of the selected citizen, with dropsdown with ranks available
 * ~~purchasing a plot as a resident (not a new chunk for the city)~~
 * ~~displaying a list of player friends and adding/removing to/from it~~
 * setting up flags for a citizen/city - they are used for newly acquired city plots/after players purchase city plots for theirself
