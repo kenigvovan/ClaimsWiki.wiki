@@ -13,4 +13,15 @@ The GUI [default hotket is CTRL + P] should provide the player with various type
 <img src="https://github.com/kenigvovan/ClaimsWiki/assets/37613808/cd91685d-624d-438a-8d0a-221a9502beae.png"  width="606" height="718">
 </details>
 
+<details> 
+<summary>The Plot tab will display information about the claim. At this point you need to click the arrow button to update info about it. Using the buttons you can configure flags, type, sales price, tax. </summary>
+
+<img src="https://github.com/kenigvovan/ClaimsWiki/assets/37613808/b53fb3a5-54a3-42c8-be2c-678a35c41a13.png"  width="606" height="718">
+</details>
+
+<details> 
+<summary>Ranks tab can be opened through city tab but only by mayor. You'll be able to select player and grant them rank which has some additional permissions and check already granted ranks there.</summary>
+
+<img src="https://github.com/kenigvovan/ClaimsWiki/assets/37613808/d1faf5b9-c119-4605-a9c4-eea8e639fc55.png"  width="606" height="718">
+</details>
 
