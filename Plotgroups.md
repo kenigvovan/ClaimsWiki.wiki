@@ -22,11 +22,11 @@ After it's created you can open info and:
 <img src="https://github.com/user-attachments/assets/378dc209-3c01-4cd6-bef3-e5cac363db8c"  width="900" height="470">
 </details> 
 
-Open the invitation menu with the button and there you’ll see the city and group name, which can accept or decline right there.
 <details> 
-<summary>Add or remove the chunk you’re standing on (as long as it’s inside your city).</summary>
+<summary>Open the invitation menu with the button..</summary>
 <img src="https://github.com/user-attachments/assets/49a933a7-35cf-4f6a-b248-ccaf1baf0cd5"  width="900" height="470">
 </details> 
 <details> 
+<summary>and there you’ll see the city and group name, which can accept or decline right there.</summary>
 <img src="https://github.com/user-attachments/assets/473a86f6-90e9-43f4-b1a7-e33d8d3f65b4"  width="900" height="470">
 </details> 
